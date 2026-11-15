@@ -8,3 +8,12 @@
  ㅤ ㅤ ㅤㅤ<img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/4d6db8a8-0808-432f-a2ea-6988545ed674" /> ㅤㅤㅤㅤㅤ<a href="https://rentry.co/boomboxified">rentry</a></p>
 <p align="center"><img width="500" height="30" alt="image" src="https://github.com/user-attachments/assets/9742cf31-a4c8-40fc-a91b-8353bbf10e28" />
 </p>
+
+<div align="center" >
+<details>
+<summary><img width="20" height="20" alt="tumblr_1db2c9d922b722799187d0e714ae3156_ce713c1c_75" src="https://github.com/user-attachments/assets/b77277a6-9c7a-44ed-9663-18ff7a8cdff8" />
+</summary>
+
+[THE-TEMPIST](https://github.com/THE-TEMPIST)ㅤㅤ,ㅤㅤ[pt-everypony](https://github.com/pt-everypony)
+</details>
+</div>
