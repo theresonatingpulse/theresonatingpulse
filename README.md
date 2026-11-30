@@ -1,22 +1,3 @@
-<p align="center"><img width="864" height="56" alt="image" src="https://github.com/user-attachments/assets/0b3db1a1-5ee6-44e7-a0d1-3fcedb6385be" /></p>
-<p align="center"><img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/0e9858ea-1dea-490b-be71-ae527734490d" /></p>
-<p align="center">ㅤ ㅤㅤaristo ㅤㅤㅤor ㅤㅤㅤgemini !</p>
-
-<p align="center">ㅤ ㅤminorㅤ&&ㅤany prnsㅤ
-<img src="https://komarev.com/ghpvc/?username=theresonatingpulse&color=80A467&label=Listeners+𑣲𝄞+&abbreviated=true" alt="counter" title="counter">ㅤeng / fil . GMT +8 </p>
-<p align="center">ㅤ ㅤ ㅤ<a href="https://aristophonic.atabook.org/">atabook</a>
- ㅤ ㅤ ㅤㅤ<img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/4d6db8a8-0808-432f-a2ea-6988545ed674" /> ㅤㅤㅤㅤㅤ<a href="https://rentry.co/boomboxified">rentry</a></p>
-<p align="center"><img width="864" height="56" alt="image" src="https://github.com/user-attachments/assets/9742cf31-a4c8-40fc-a91b-8353bbf10e28" />
-</p>
-
-<div align="center" >
-<details>
-<summary><img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/377ef735-3612-49de-baa4-5c06a9583b87" />
-
-</summary>
-
-[THE-TEMPIST](https://github.com/THE-TEMPIST)ㅤㅤ,ㅤㅤ[pt-everypony](https://github.com/pt-everypony)ㅤㅤ,ㅤㅤ[piddlesjet](https://github.com/piddlesjet)
-
-pony town's cooler boombox ♡
-</details>
-</div>
+| [![Typing SVG](https://readme-typing-svg.demolab.com?font=Cossette+Titre&size=30&pause=1000&color=759264&center=true&vCenter=true&width=435&lines=Your+dancing+could+use+a+bit+of+work!)](https://git.io/typing-svg) | <img width="900" height="60" alt="Untitled71_20261010203013" src="https://github.com/user-attachments/assets/0a9ae115-2572-4c3c-9c4b-06e58107f1e6" /> |
+| :---: | :---: |
+| <img width="300" height="170" alt="Untitled168_20260823215422" src="https://github.com/user-attachments/assets/7d4943e0-8fb7-4bb4-8b7b-d5ccfc24da94" /><br>[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cossette+Titre&pause=1000&color=759264&center=true&vCenter=true&width=435&lines=I+got+a+concert+to+catch%2C+so+let's+make+this+quick!)](https://git.io/typing-svg)<br><img width="300" height="20" alt="Untitled71_20261010204539" src="https://github.com/user-attachments/assets/c580fb61-d18e-4c61-9c76-bd6dd779ed55" /><br><details><summary>$\color{#95B472}{\text{ᯓ★}}$</summary>[THE-TEMPIST](https://github.com/THE-TEMPIST)ㅤ[pt-everypony](https://github.com/pt-everypony)ㅤ[piddlesjet](https://github.com/piddlesjet)<br>$\color{#D7DB9D}{\text{pony town's cooler boombox ♡}}$</details> |  <img width="150" height="150" alt="Untitled208_20261010222810" src="https://github.com/user-attachments/assets/f3ae2019-6d74-4236-9a0d-1f9dbcc1740d" /><br>$\color{#759264}{\text{aristo ㅤㅤㅤor ㅤㅤㅤgemini !}}$<br>$\color{#A0BE75}{\text{minor + any prnsㅤ☆ ★ ✮ ★ ☆ㅤeng / filㅤㅤgmt +8}}$<br><br><a href="https://aristophonic.atabook.org/">atabook</a> ㅤ<img src="https://komarev.com/ghpvc/?username=theresonatingpulse&color=80A467&label=Listeners+𑣲𝄞+&abbreviated=true" alt="counter" title="counter">ㅤ <a href="https://rentry.co/boomboxified">rentry</a> |
